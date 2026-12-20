@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="cpday11-dev" fetch="https://github.com/cpday11-dev/" />
+  <remote name="angry-im" fetch="https://gitea.angry.im/PeterCxy/" />
+
+  <!-- Device & ROM-agnostic proprietary vendor -->
+  <project path="device/coolpad/cpday11"
+           name="android_device_coolpad_cpday11"
+           remote="cpday11-dev"
+           revision="pixelos-17-qpr2" />
+  <project path="vendor/coolpad/cpday11"
+           name="proprietary_vendor_coolpad_cpday11"
+           remote="cpday11-dev"
+           revision="android-17" />
+
+  <!-- Upstream OpenEUICC (headless removable eUICC LPA) -->
+  <project path="packages/apps/OpenEUICC"
+           name="OpenEUICC"
+           remote="angry-im"
+           revision="a281500ff7d6dcfdf10e2404404a4a4b7373e9e9" />
+  <project path="prebuilts/openeuicc-deps"
+           name="android_prebuilts_openeuicc-deps"
+           remote="angry-im"
+           revision="540216793010cabc49782bd01844cd8dd28a4c7c" />
+</manifest>
