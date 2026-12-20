@@ -3,11 +3,15 @@
   <remote name="cpday11-dev" fetch="https://github.com/cpday11-dev/" />
   <remote name="angry-im" fetch="https://gitea.angry.im/PeterCxy/" />
 
-  <!-- Device & ROM-agnostic proprietary vendor -->
+  <!-- Device, GKI 6.12 kernel artifacts, and ROM-agnostic proprietary vendor -->
   <project path="device/coolpad/cpday11"
            name="android_device_coolpad_cpday11"
            remote="cpday11-dev"
            revision="pixelos-17-qpr2" />
+  <project path="device/coolpad/cpday11-kernel"
+           name="android_device_coolpad_cpday11-kernel"
+           remote="cpday11-dev"
+           revision="android16-6.12-kmi6" />
   <project path="vendor/coolpad/cpday11"
            name="proprietary_vendor_coolpad_cpday11"
            remote="cpday11-dev"
